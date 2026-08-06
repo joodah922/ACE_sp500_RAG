@@ -5,3 +5,4 @@ langchain-community
 langchain-openai
 langchain-core
 streamlit
+pypdf
